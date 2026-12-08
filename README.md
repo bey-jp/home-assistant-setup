@@ -41,6 +41,20 @@ bey.jp（ブログ）：Home Assistant サーバーの作り方 — どの PC �
 
 This repository contains Japanese instructions meant to be read by an AI agent (Claude Code, Codex CLI, Gemini CLI, or a chat AI) so that a beginner can install Home Assistant on Home Assistant Green, an x86-64 mini PC (HA OS via an Ubuntu live USB and `scripts/write-haos-x86.sh`), or a Raspberry Pi 5 (HA OS, or the deprecated Supervised method). Ask your AI to read `AI_INSTRUCTIONS.md` and follow it.
 
+Send your AI this line (it can read the Japanese instructions and will talk to you in English):
+
+```
+Read https://github.com/bey-jp/home-assistant-setup/blob/main/AI_INSTRUCTIONS.md and follow it to set up my Home Assistant server. Please talk to me in English.
+```
+
+With a chat AI such as ChatGPT or Gemini, send this instead and run the commands it gives you yourself:
+
+```
+Read https://github.com/bey-jp/home-assistant-setup/blob/main/AI_INSTRUCTIONS.md and, following its section for chat-based AIs, guide me step by step to set up my Home Assistant server. Please talk to me in English.
+```
+
+> **Beta (November 2026)**: the mini PC write script `scripts/write-haos-x86.sh` hasn't had a full test on real hardware yet. Only try it on a PC with no data you need.
+
 ## License
 
 MIT. Home Assistant is a trademark of the Open Home Foundation. This project is not affiliated with Home Assistant or Nabu Casa.
